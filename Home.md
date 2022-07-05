@@ -1,11 +1,18 @@
-Welcome to the kitty script wiki!
+**To print text type** `say()`
+**How it works it's just like print in python**
 
-To print type;
-`say()`
+**How to generate a random number** `generatenumber()`
 
-To save a variable Type;
-`store1-1000()`
+_Note: soon generatenumber will have parameters like generatenumber(200, 1000)_
 
-To output a variable use;
-`outputstore1-1000`
+**addnum() is used to add two numbers together like this** `addnum(10, 20) The answer would be 30`
 
+**addfloat() is the exact same but with floats**
+
+**divide() divide's two numbers**
+
+**version() shows the current version**
+
+**CreateFile() has 2 perimeters CreateFile(Nameoffile.something, Content of file)**
+
+_Short description: Cerate's a file with text in it_
