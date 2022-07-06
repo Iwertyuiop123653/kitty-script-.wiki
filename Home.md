@@ -3,7 +3,7 @@
 
 **How to generate a random number** `generatenumber()`
 
-_Note: soon generatenumber will have parameters like generatenumber(200, 1000)_
+_Note: Now generatenumber will have parameters like generatenumber(200, 1000)_
 
 **addnum() is used to add two numbers together like this** `addnum(10, 20) The answer would be 30`
 
