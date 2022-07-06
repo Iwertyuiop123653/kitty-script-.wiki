@@ -1,5 +1,5 @@
 **To print text type** `say()`
-**How it works it's just like print in python**
+**How does it work it's just like print in python**
 
 **How to generate a random number** `generatenumber()`
 
@@ -16,3 +16,8 @@ _Note: soon generatenumber will have parameters like generatenumber(200, 1000)_
 **CreateFile() has 2 perimeters CreateFile(Nameoffile.something, Content of file)**
 
 _Short description: Cerate's a file with text in it_
+
+
+**hashshaw256() create a hash by hashshaw256(putting the text you want to hash here)**
+
+_Short description: create hashes_
