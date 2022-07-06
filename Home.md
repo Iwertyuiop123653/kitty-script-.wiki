@@ -21,3 +21,5 @@ _Short description: Cerate's a file with text in it_
 **hashshaw256() create a hash by hashshaw256(putting the text you want to hash here)**
 
 _Short description: create hashes_
+
+**curtime() shows current time**
