@@ -1,0 +1,1 @@
+go to https://slimwiki.com/kittyscript/welcome
